@@ -93,10 +93,6 @@ optional arguments:
                         use tvmaze tag name based msg)
   -y TYPE, --type TYPE  the media type for the stub (must be a valid Kodi
                         type)
-  -u TVMAZE_USER, --tvmaze_user TVMAZE_USER
-                        the TV Maze user id (only needed for certain functions)
-  -a TVMAZE_APIKEY, --tvmaze_apikey TVMAZE_APIKEY
-                        the TV Maze api key (only needed for certain functions)
   -r, --streamfile      output as a stream file instead of a media stub
 ```
 
